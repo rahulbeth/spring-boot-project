@@ -45,3 +45,5 @@ resetBtn.addEventListener('click', () => {
     gameActive = true;
     currentPlayer = 'X';
 });
+
+
